@@ -1,4 +1,4 @@
-# [8-bit]()
+# [8-bit](https://github.com/9weeks-app-web/Team-8/wiki/)
 
 ## 프로젝트 개요
 
