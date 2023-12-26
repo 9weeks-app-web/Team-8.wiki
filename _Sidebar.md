@@ -8,7 +8,7 @@
 ## 개발 문서
 
 - [개발 가이드]()
-- [코드 스타일 및 컨벤션]()
+- [코드 스타일 및 컨벤션](https://github.com/9weeks-app-web/Team-8/wiki/CodeConvention)
 - [커밋 컨벤션]()
 - [브랜치 전략]()
 
