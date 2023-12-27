@@ -11,6 +11,7 @@
 - [코드 스타일 및 컨벤션](https://github.com/9weeks-app-web/Team-8/wiki/CodeConvention)
 - [커밋 컨벤션](https://github.com/9weeks-app-web/Team-8/wiki/CommitConvention)
 - [브랜치 전략](https://github.com/9weeks-app-web/Team-8/wiki/BranchStrategy)
+- [애자일 프로세스](https://github.com/9weeks-app-web/Team-8/wiki/Agile)
 
 ## 설계 문서
 
