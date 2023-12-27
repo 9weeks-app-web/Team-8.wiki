@@ -3,7 +3,7 @@
 ## 프로젝트 개요
 
 - [프로젝트 소개](https://github.com/9weeks-app-web/Team-8/wiki/#about-the-project)
-- [팀원 및 역할]()
+- [팀원 및 역할](https://github.com/9weeks-app-web/Team-8/wiki#teammates)
 
 ## 개발 문서
 
