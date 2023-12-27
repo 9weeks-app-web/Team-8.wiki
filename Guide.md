@@ -7,7 +7,7 @@
 - 매일 정해진 시간에 짧게 팀 상태를 공유합니다.
 - 각 팀원은 어제 한 일, 오늘 할 일, 그리고 장애물에 대해 이야기합니다.
 
-### [Weekly Retrospective](https://github.com/9weeks-app-web/Team-8/wiki/WeeklyRetospective)
+### [Weekly Retrospective](https://github.com/9weeks-app-web/Team-8/wiki/WeeklyRetrospective)
 
 - 매주 금요일, 주간 회고를 진행합니다.
 - 팀원들은 지난 주의 성취, 개선점 및 다음 주의 목표에 대해 논의합니다.

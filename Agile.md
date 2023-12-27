@@ -10,7 +10,7 @@
 목적: 일일 진행 상황 공유, 문제 해결을 위한 빠른 피드백.
 형식: 매일 15분 이내의 짧은 미팅. 각 팀원은 어제 한 일, 오늘 할 일, 장애물을 공유합니다.
 
-## [Weekly Retrospective](https://github.com/9weeks-app-web/Team-8/wiki/WeeklyRetospective)
+## [Weekly Retrospective](https://github.com/9weeks-app-web/Team-8/wiki/WeeklyRetrospective)
 
 목적: 주간 회고를 통해 지난 주의 작업 평가, 개선 사항 도출, 다음 주 목표 설정.
 형식: 주간 마지막 날, 각 팀원의 성취와 개선점을 공유하고, 팀 전체의 발전 방향에 대해 논의합니다.
