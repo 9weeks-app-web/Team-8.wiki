@@ -13,17 +13,17 @@
 - 새 branch 생성: 생성한 issue 화면에서 branch를 생성합니다. branch 명명은 다음과 같은 규칙을 따르며 작업 내용을 명확하게 반영해야 합니다.
 
   - Feature : 기능 추가
-    `feature/<작업 내용> #<이슈번호>`
+    `feature/<작업 내용>`
   - Bugfix : 버그 수정
-    `bugfix/<작업 내용> #<이슈번호>`
+    `bugfix/<작업 내용>`
   - Docs : 문서 작업
-    `docs/<작업 내용> #<이슈번호>`
+    `docs/<작업 내용>`
   - Refactoring : 리팩토링
-    `refactor/<작업 내용> #<이슈번호>`
+    `refactor/<작업 내용>`
   - Test : 테스트 추가 또는 수정
-    `test/<작업 내용> #<이슈번호>`
+    `test/<작업 내용>`
   - Hotfix : 핫픽스
-    `hotfix/<작업 내용> #<이슈번호>`
+    `hotfix/<작업 내용>`
 
 - 변경 사항 커밋: 작업 중인 브랜치에 변경 사항을 가능한 자주 커밋합니다. 커밋 메시지는 변경 내용을 명확하게 설명해야 하며 [커밋 컨벤션](https://github.com/9weeks-app-web/Team-8/wiki/CommitConvention)을 준수해야 합니다.
 
