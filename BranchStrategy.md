@@ -14,6 +14,8 @@
 
   - Feature : 기능 추가
     `feature/<작업 내용>`
+  - Style : 디자인 및 스타일링
+    `Style/<작업 내용>`
   - Bugfix : 버그 수정
     `bugfix/<작업 내용>`
   - Docs : 문서 작업
