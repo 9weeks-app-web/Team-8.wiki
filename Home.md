@@ -32,9 +32,9 @@
 
 ## Weekly Sprint Discussion
 
-|                                            Sprint 0                                            |    Sprint 1     |     Sprint 2     | Sprint 3 |
-| :--------------------------------------------------------------------------------------------: | :-------------: | :--------------: | :------: |
-| [12월 25일 - 31일](https://github.com/9weeks-app-web/Team-8/wiki/23.12.29_WeeklyRetrospective) | [1월 1일 - 7일] | [1월 8일 - 11일] |   TBD    |
+|                                            Sprint 0                                            |                                          Sprint 1                                           |     Sprint 2     | Sprint 3 |
+| :--------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------: | :--------------: | :------: |
+| [12월 25일 - 31일](https://github.com/9weeks-app-web/Team-8/wiki/23.12.29_WeeklyRetrospective) | [1월 1일 - 7일](https://github.com/9weeks-app-web/Team-8/wiki/24.01.05_WeeklyRetrospective) | [1월 8일 - 11일] |   TBD    |
 
 </div>
 
